@@ -1,0 +1,51 @@
+{
+  "students": {
+    "b85d0103-643d-47e1-9747-87f4d20e293a": {
+      "student_id": "b85d0103-643d-47e1-9747-87f4d20e293a",
+      "name": "Henrique",
+      "email": null
+    },
+    "8116d34f-516c-4494-a560-5de43945d54a": {
+      "student_id": "8116d34f-516c-4494-a560-5de43945d54a",
+      "name": "Pedro",
+      "email": null
+    }
+  },
+  "classrooms": {
+    "1f205094-334e-491a-8338-46c14d91e822": {
+      "classroom_id": "1f205094-334e-491a-8338-46c14d91e822",
+      "name": "MAth",
+      "student_ids": [
+        "b85d0103-643d-47e1-9747-87f4d20e293a",
+        "8116d34f-516c-4494-a560-5de43945d54a"
+      ]
+    }
+  },
+  "lessons": {
+    "b688baa2-6047-43a2-ab94-bd78717e32f0": {
+      "lesson_id": "b688baa2-6047-43a2-ab94-bd78717e32f0",
+      "classroom_id": "1f205094-334e-491a-8338-46c14d91e822",
+      "topic": "CDI",
+      "scheduled_for": "2026-02-24"
+    }
+  },
+  "attendances": {
+    "045ff359-8ea3-4de1-8e1e-5ea061422494": {
+      "attendance_id": "045ff359-8ea3-4de1-8e1e-5ea061422494",
+      "lesson_id": "b688baa2-6047-43a2-ab94-bd78717e32f0",
+      "created_at": "2026-02-25T01:04:29.574375",
+      "presences": [
+        {
+          "student_id": "b85d0103-643d-47e1-9747-87f4d20e293a",
+          "status": "P",
+          "noted_at": "2026-02-25T01:05:23.365038"
+        },
+        {
+          "student_id": "8116d34f-516c-4494-a560-5de43945d54a",
+          "status": "F",
+          "noted_at": "2026-02-25T01:06:59.442201"
+        }
+      ]
+    }
+  }
+}
